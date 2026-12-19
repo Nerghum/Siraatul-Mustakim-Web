@@ -50,7 +50,7 @@ export default function CreateKitabPage() {
     defaultValues: {
       title: "",
       author: "",
-      status: "draft",
+      status: "published",
       bookType: "pdf",
       content: "",
       chapters: [],

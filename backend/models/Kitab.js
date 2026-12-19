@@ -63,7 +63,7 @@ const kitabSchema = new mongoose.Schema(
     status: {
       type: String,
       enum: ["published", "draft"],
-      default: "draft",
+      default: "published",
     },
     views: {
       type: Number,
